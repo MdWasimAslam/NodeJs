@@ -1,0 +1,18 @@
+[
+  { "id": 1, "title": "iPhone 15 Pro", "price": 999.99, "brand": "Apple" },
+  {
+    "id": 2,
+    "title": "Galaxy S24 Ultra",
+    "price": 199.99,
+    "brand": "Samsung"
+  },
+  { "id": 3, "title": "Sony WH-1000XM5", "price": 398, "brand": "Sony" },
+  { "id": 4, "title": "MacBook Air M3", "price": 1099.99, "brand": "Apple" },
+  { "id": 5, "title": "Dell XPS 13", "price": 999, "brand": "Dell" },
+  { "id": 6, "title": "Nintendo Switch", "price": 349.99, "brand": "Nintendo" },
+  { "id": 7, "title": "iPad Pro M4", "price": 999, "brand": "Apple" },
+  { "id": 8, "title": "MX Master 3S", "price": 99.99, "brand": "Logitech" },
+  { "id": 9, "title": "LG C3 65\" OLED TV", "price": 1599.99, "brand": "LG" },
+  { "id": 10, "title": "GoPro HERO12", "price": 399.99, "brand": "GoPro" },
+  { "id": 11, "title": "Micromax Blaze", "price": 149.99, "brand": "Micromax" }
+]
